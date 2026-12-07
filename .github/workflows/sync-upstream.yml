@@ -1,0 +1,13 @@
+name: Sync upstream
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+jobs:
+  sync:
+    permissions:
+      contents: write
+      pull-requests: write
+    uses: akioweh/workflows/.github/workflows/sync-upstream.yml@main
